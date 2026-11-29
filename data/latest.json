@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:45:25.784279+09:00",
+  "generated_at": "2026-11-29T11:53:03.209422+09:00",
   "requested_as_of": null,
   "as_of": "2026-11-27",
   "indicator_order": [
@@ -12,7 +12,7 @@
       "source": "Yahoo Finance (DX-Y.NYB)",
       "as_of": "2026-11-27",
       "prev_close": {
-        "value": 104.014,
+        "value": 104.01,
         "display": "104.01"
       },
       "sma": {
@@ -27,7 +27,7 @@
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 103.4139,
+          "ma_value": 103.4136,
           "ma_display": "103.41",
           "status_text": "상향 돌파",
           "display": "103.41 (종가 104.01 → 상향 돌파)",
@@ -37,7 +37,7 @@
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 103.9535,
+          "ma_value": 103.9525,
           "ma_display": "103.95",
           "status_text": "상향 돌파",
           "display": "103.95 (종가 104.01 → 상향 돌파)",
