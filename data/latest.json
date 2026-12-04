@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T06:22:56.240142+09:00",
+  "generated_at": "2026-12-04T19:57:15.330308+09:00",
   "requested_as_of": null,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "indicator_order": [
     "dxy",
     "fxi"
@@ -10,40 +10,40 @@
     "dxy": {
       "label": "달러인덱스",
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "prev_close": {
-        "value": 105.055,
-        "display": "105.06"
+        "value": 105.261,
+        "display": "105.26"
       },
       "sma": {
         "60": {
-          "ma_value": 102.7166,
-          "ma_display": "102.72",
+          "ma_value": 102.7882,
+          "ma_display": "102.79",
           "status_text": "상향 돌파",
-          "display": "102.72 (종가 105.06 → 상향 돌파)",
-          "streak": 56,
+          "display": "102.79 (종가 105.26 → 상향 돌파)",
+          "streak": 57,
           "breakout": true,
-          "streak_display": "56일째",
+          "streak_display": "57일째",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 104.1096,
-          "ma_display": "104.11",
+          "ma_value": 104.1908,
+          "ma_display": "104.19",
           "status_text": "상향 돌파",
-          "display": "104.11 (종가 105.06 → 상향 돌파)",
-          "streak": 17,
+          "display": "104.19 (종가 105.26 → 상향 돌파)",
+          "streak": 18,
           "breakout": true,
-          "streak_display": "17일째",
+          "streak_display": "18일째",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 104.603,
-          "ma_display": "104.60",
+          "ma_value": 104.8502,
+          "ma_display": "104.85",
           "status_text": "상향 돌파",
-          "display": "104.60 (종가 105.06 → 상향 돌파)",
-          "streak": 5,
+          "display": "104.85 (종가 105.26 → 상향 돌파)",
+          "streak": 6,
           "breakout": true,
-          "streak_display": "5일째",
+          "streak_display": "6일째",
           "copper_friendly": false
         }
       }
