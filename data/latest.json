@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T00:56:32.069274+09:00",
+  "generated_at": "2026-12-16T18:43:32.665526+09:00",
   "requested_as_of": null,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "indicator_order": [
     "dxy",
     "fxi"
@@ -10,37 +10,37 @@
     "dxy": {
       "label": "달러인덱스",
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "prev_close": {
-        "value": 105.943,
-        "display": "105.94"
+        "value": 106.242,
+        "display": "106.24"
       },
       "sma": {
         "60": {
-          "ma_value": 103.3423,
-          "ma_display": "103.34",
+          "ma_value": 103.3496,
+          "ma_display": "103.35",
           "status_text": "상향 돌파",
-          "display": "103.34 (종가 105.94 → 상향 돌파)",
+          "display": "103.35 (종가 106.24 → 상향 돌파)",
           "streak": 64,
           "breakout": true,
           "streak_display": "64일째",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 104.9979,
-          "ma_display": "105.00",
+          "ma_value": 105.0209,
+          "ma_display": "105.02",
           "status_text": "상향 돌파",
-          "display": "105.00 (종가 105.94 → 상향 돌파)",
+          "display": "105.02 (종가 106.24 → 상향 돌파)",
           "streak": 25,
           "breakout": true,
           "streak_display": "25일째",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 105.5386,
-          "ma_display": "105.54",
+          "ma_value": 105.8355,
+          "ma_display": "105.84",
           "status_text": "상향 돌파",
-          "display": "105.54 (종가 105.94 → 상향 돌파)",
+          "display": "105.84 (종가 106.24 → 상향 돌파)",
           "streak": 4,
           "breakout": true,
           "streak_display": "4일째",
@@ -51,37 +51,37 @@
     "fxi": {
       "label": "FXI (iShares China Large-Cap ETF)",
       "source": "Yahoo Finance (FXI)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-14",
       "prev_close": {
-        "value": 30.365,
-        "display": "$30.36"
+        "value": 31.06,
+        "display": "$31.06"
       },
       "sma": {
         "60": {
-          "ma_value": 32.4909,
-          "ma_display": "$32.49",
+          "ma_value": 32.5756,
+          "ma_display": "$32.58",
           "status_text": "이평선 아래",
-          "display": "$32.49 (종가 $30.36 → 이평선 아래)",
+          "display": "$32.58 (종가 $31.06 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 31.3342,
-          "ma_display": "$31.33",
+          "ma_value": 31.4062,
+          "ma_display": "$31.41",
           "status_text": "이평선 아래",
-          "display": "$31.33 (종가 $30.36 → 이평선 아래)",
+          "display": "$31.41 (종가 $31.06 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 31.017,
-          "ma_display": "$31.02",
+          "ma_value": 31.218,
+          "ma_display": "$31.22",
           "status_text": "이평선 아래",
-          "display": "$31.02 (종가 $30.36 → 이평선 아래)",
+          "display": "$31.22 (종가 $31.06 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
