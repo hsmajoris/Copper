@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T11:04:50.881592+09:00",
+  "generated_at": "2026-12-18T10:16:48.505446+09:00",
   "requested_as_of": null,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "indicator_order": [
     "dxy",
     "fxi"
@@ -10,40 +10,40 @@
     "dxy": {
       "label": "달러인덱스",
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "prev_close": {
-        "value": 106.513,
-        "display": "106.51"
+        "value": 105.945,
+        "display": "105.94"
       },
       "sma": {
         "60": {
-          "ma_value": 103.4125,
-          "ma_display": "103.41",
+          "ma_value": 103.4738,
+          "ma_display": "103.47",
           "status_text": "상향 돌파",
-          "display": "103.41 (종가 106.51 → 상향 돌파)",
-          "streak": 65,
+          "display": "103.47 (종가 105.94 → 상향 돌파)",
+          "streak": 66,
           "breakout": true,
-          "streak_display": "65일째",
+          "streak_display": "66일째",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 105.0902,
-          "ma_display": "105.09",
+          "ma_value": 105.2361,
+          "ma_display": "105.24",
           "status_text": "상향 돌파",
-          "display": "105.09 (종가 106.51 → 상향 돌파)",
-          "streak": 26,
+          "display": "105.24 (종가 105.94 → 상향 돌파)",
+          "streak": 27,
           "breakout": true,
-          "streak_display": "26일째",
+          "streak_display": "27일째",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 105.8666,
-          "ma_display": "105.87",
+          "ma_value": 105.943,
+          "ma_display": "105.94",
           "status_text": "상향 돌파",
-          "display": "105.87 (종가 106.51 → 상향 돌파)",
-          "streak": 5,
+          "display": "105.94 (종가 105.94 → 상향 돌파)",
+          "streak": 6,
           "breakout": true,
-          "streak_display": "5일째",
+          "streak_display": "6일째",
           "copper_friendly": false
         }
       }
@@ -51,37 +51,37 @@
     "fxi": {
       "label": "FXI (iShares China Large-Cap ETF)",
       "source": "Yahoo Finance (FXI)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "prev_close": {
-        "value": 30.26,
-        "display": "$30.26"
+        "value": 30.23,
+        "display": "$30.23"
       },
       "sma": {
         "60": {
-          "ma_value": 32.4883,
-          "ma_display": "$32.49",
+          "ma_value": 32.4345,
+          "ma_display": "$32.43",
           "status_text": "이평선 아래",
-          "display": "$32.49 (종가 $30.26 → 이평선 아래)",
+          "display": "$32.43 (종가 $30.23 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 31.3262,
-          "ma_display": "$31.33",
+          "ma_value": 31.2479,
+          "ma_display": "$31.25",
           "status_text": "이평선 아래",
-          "display": "$31.33 (종가 $30.26 → 이평선 아래)",
+          "display": "$31.25 (종가 $30.23 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 30.996,
-          "ma_display": "$31.00",
+          "ma_value": 30.782,
+          "ma_display": "$30.78",
           "status_text": "이평선 아래",
-          "display": "$31.00 (종가 $30.26 → 이평선 아래)",
+          "display": "$30.78 (종가 $30.23 → 이평선 아래)",
           "streak": 0,
           "breakout": false,
           "streak_display": "",
