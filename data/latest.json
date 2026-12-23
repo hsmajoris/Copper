@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T12:04:54.581745+09:00",
+  "generated_at": "2026-12-23T10:59:03.057208+09:00",
   "requested_as_of": null,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "indicator_order": [
     "dxy",
     "fxi"
@@ -10,41 +10,41 @@
     "dxy": {
       "label": "달러인덱스",
       "source": "Yahoo Finance (DX-Y.NYB)",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "prev_close": {
-        "value": 106.277,
-        "display": "106.28"
+        "value": 106.165,
+        "display": "106.17"
       },
       "sma": {
         "60": {
-          "ma_value": 103.7792,
-          "ma_display": "103.78",
+          "ma_value": 103.8826,
+          "ma_display": "103.88",
           "status_text": "상향 돌파",
-          "display": "103.78 (종가 106.28 → 상향 돌파)",
-          "streak": 68,
+          "display": "103.88 (종가 106.17 → 상향 돌파)",
+          "streak": 69,
           "breakout": true,
-          "streak_display": "68일째",
+          "streak_display": "69일째",
           "copper_friendly": false
         },
         "20": {
-          "ma_value": 105.4905,
-          "ma_display": "105.49",
+          "ma_value": 105.5768,
+          "ma_display": "105.58",
           "status_text": "상향 돌파",
-          "display": "105.49 (종가 106.28 → 상향 돌파)",
-          "streak": 29,
+          "display": "105.58 (종가 106.17 → 상향 돌파)",
+          "streak": 30,
           "breakout": true,
-          "streak_display": "29일째",
+          "streak_display": "30일째",
           "copper_friendly": false
         },
         "7": {
-          "ma_value": 106.1914,
-          "ma_display": "106.19",
-          "status_text": "상향 돌파",
-          "display": "106.19 (종가 106.28 → 상향 돌파)",
-          "streak": 8,
-          "breakout": true,
-          "streak_display": "8일째",
-          "copper_friendly": false
+          "ma_value": 106.257,
+          "ma_display": "106.26",
+          "status_text": "이평선 아래",
+          "display": "106.26 (종가 106.17 → 이평선 아래)",
+          "streak": 0,
+          "breakout": false,
+          "streak_display": "",
+          "copper_friendly": true
         }
       }
     },
